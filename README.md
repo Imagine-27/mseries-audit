@@ -1,3 +1,5 @@
+[![GitProof: Cryptographically Sealed](https://gitproof.legendrail.com/badge.svg)](https://gitproof.legendrail.com)
+
 # mseries-audit
 Apple M series hardware security audit tool
 
